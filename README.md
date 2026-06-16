@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Tanjum Motin Mitul
 - 👀 I’m interested in Competitive Programming, Machine Learning, Deep Learning
-- 📫 How to reach me u1804033@student.cuet.ac.bd
+- 📫 How to reach me tanjum.motin.mitul@gmail.com
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/tanjum-motin-mitul-602a1b19a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajarshee-roy-01628a228" height="30" width="40" /></a>
