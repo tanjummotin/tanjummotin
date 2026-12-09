@@ -1,44 +1,17 @@
-- 👋 Hi, I’m Tanjum Motin Mitul
-- 👀 I’m interested in Competitive Programming, Machine Learning, Deep Learning
-- 📫 How to reach me tanjum.motin.mitul@gmail.com
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/tanjum-motin-mitul-602a1b19a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajarshee-roy-01628a228" height="30" width="40" /></a>
-</p>
+# Hi, I'm Tanjum Motin Mitul 👋
 
-## 🛠️ Skills
+M.Sc. student in Computer Science at the **University of Manitoba**, working in the Software Quality & Maintenance (SQM) Lab with Prof. Shaiful Chowdhury. My research spans **software engineering, machine learning and AI/LLMs for code**, with a current focus on **green software**: how developers, ML libraries and AI coding agents handle software energy use.
 
-### Languages
+🌐 **[tanjummotin.github.io](https://tanjummotin.github.io)** · 📫 tanjum.motin.mitul@gmail.com · [LinkedIn](https://www.linkedin.com/in/tanjum-motin-mitul-602a1b19a/) · [Google Scholar](https://scholar.google.ca/citations?user=CHkgq0cAAAAJ&hl=en)
 
-![typescript](https://img.shields.io/badge/C-3178C6?style=for-the-badge&logo=C&logoColor=white)
-![typescript](https://img.shields.io/badge/c++-3178C6?style=for-the-badge&logo=c++&logoColor=white)
-![python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### 🔬 Current research
+- **Software energy concerns in AI coding agents**, MSR 2026 Challenge Track · [paper](https://dl.acm.org/doi/full/10.1145/3793302.3793594)
+- **Energy efficiency in open-source ML libraries**: mining repositories and optimizing scikit-learn's random forest (under review)
+- **Retrieval-augmented code generation for energy efficiency** (ongoing)
 
-### Front-End Development
+### 🏆 Competitive programming
+Codeforces Specialist (1438) · CodeChef 3★ (1680) · 1,200+ problems solved in 250+ contests  
+Champion, Luna Shamsuddoha All Girls' Programming Contest 2023 · ICPC Algo Queen Finals 2023 · ICPC Dhaka Regional 2023
 
-
-![html](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![css](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-### Database
-
-![mysql](https://img.shields.io/badge/-My%20SQL-lightblue?style=for-the-badge&logo=mysql)
-
-
-
-## 🔗 Links
-
-[![codeforces](https://img.shields.io/badge/Codeforces-red?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/tanjum)
-[![stopstalk](https://img.shields.io/badge/Stopstalk-darkblue?style=for-the-badge&logo=stopstalk&logoColor=red)](https://www.stopstalk.com/user/profile/1804033_Mitul)
-[![lightoj](https://img.shields.io/badge/Lightoj-darkviolet?style=for-the-badge&logo=laravel&logoColor=violet)](https://lightoj.com/user/tanjummotin)
-
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=tanjummotin)](https://github.com/ryo-ma/github-profile-trophy)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tanjummotin)](https://github.com/anuraghazra/github-readme-stats)
-
-
-
-<!---
-tanjummotin/tanjummotin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[![Codeforces](https://img.shields.io/badge/Codeforces-1438-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/tanjum)
+[![CodeChef](https://img.shields.io/badge/CodeChef-3★-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/mitul_1717)
